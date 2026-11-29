@@ -1,5 +1,3 @@
-//LISTA 2
-//Questão 4
 
 #include <stdio.h>
 
@@ -9,7 +7,7 @@ int main (void) {
 	printf("Velocicade em mph : ");
 	scanf("%f", &m);
 	km = ((m) * 1.6);
-	printf("%f\n", km );
+	printf("Velocidade em km : %.2f\n", km );
 	if (km <= 80) {
 		printf("ACELERE \n");
 	} else if (km >= 100) {
