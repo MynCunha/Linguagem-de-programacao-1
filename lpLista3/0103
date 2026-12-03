@@ -1,0 +1,2 @@
+1 -
+ Tipos servem para que a memória possa reservar adequadamente o espaço necessário para armezenar aquela informação, servem mais especificamente para que o espaço da memória seja bem utilizado, não reservando mais q o necessário para cada informação.
