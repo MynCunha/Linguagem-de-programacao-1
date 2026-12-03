@@ -1,0 +1,16 @@
+2 -
+
+ Espero que ele não funcione pois é uma operação entre um 'int' e um 'char'
+
+
+mensagem de erro :
+
+0203.c: In function ‘main’:
+0203.c:3:30: error: invalid operands to binary - (have ‘int’ and ‘char *’)
+    3 |     printf("Soma = %d\n", 100-"10");
+      |                              ^
+      |                              |
+      |                              char *
+
+Não foi possivel compilar pois a operação entre 'int' e 'char' é inválida (não é possível ser realizada)
+
