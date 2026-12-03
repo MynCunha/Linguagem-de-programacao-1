@@ -1,0 +1,12 @@
+4 -
+
+Tipagem dinâmica - Variaveis podem mudar de tipo
+		 - A verificação dos tipos ocorre enquanto o programa está em execução
+ Exemplos - Python, Javascript
+
+
+Tipagem estática - As variáveis não podem mudar de tipo
+		 - A verificação dos tipos ocorre antes da execução
+ Exemplos - C, C++
+
+A linguam estática é dita como mais rápida pois como a verificação dos tipos acontece antes da execução do código. Na linguagem dinamica a verificação de tipos e a execução ocorrem juntos levando mais tempo para o código ser executado.
