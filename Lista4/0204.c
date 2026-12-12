@@ -1,5 +1,4 @@
  #include <stdio.h>
-//As respostas da 1 e 2 estão aqui
 
 int eh_primo (int num) {
 	int v = 1; 
